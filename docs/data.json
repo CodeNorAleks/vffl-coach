@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07T16:31:44.139653+00:00",
+ "generated": "2026-12-08T22:57:43.537869+00:00",
  "season": 2026,
  "week": 13,
  "league": {
@@ -26,7 +26,7 @@
   "roster_id": 3,
   "team": "BosnianCougars",
   "owner": "BosnianCougars",
-  "record": "4-8",
+  "record": "4-9",
   "faab_left": 39,
   "waiver_position": 9
  },
@@ -140,126 +140,126 @@
   }
  ],
  "needs": {
-  "QB": -4.4,
-  "RB": 1.6,
+  "QB": -4.8,
+  "RB": 3.2,
   "WR": 4.5,
-  "TE": 2.4,
-  "K": -0.2,
-  "DEF": 1.0
+  "TE": 2.3,
+  "K": -0.5,
+  "DEF": 0.1
  },
  "waivers": {
   "targets": [
    {
     "player_id": "9756",
     "tier": "depth",
-    "gain_vs_my_starter": 1.1,
+    "gain_vs_my_starter": 1.0,
     "bid": 2,
-    "why": "6.7 ROS avg vs your WR floor 5.6; trending 142389 adds"
+    "why": "6.5 ROS avg vs your WR floor 5.5; trending 64827 adds"
    },
    {
     "player_id": "2505",
     "tier": "depth",
     "gain_vs_my_starter": 0.8,
     "bid": 2,
-    "why": "5.4 ROS avg vs your TE floor 4.6; trending 100494 adds"
+    "why": "5.4 ROS avg vs your TE floor 4.6; trending 352314 adds"
    },
    {
     "player_id": "8134",
     "tier": "depth",
-    "gain_vs_my_starter": 0.5,
+    "gain_vs_my_starter": 0.6,
     "bid": 2,
-    "why": "6.1 ROS avg vs your WR floor 5.6; trending 94077 adds"
-   },
-   {
-    "player_id": "12499",
-    "tier": "depth",
-    "gain_vs_my_starter": 0.1,
-    "bid": 2,
-    "why": "5.7 ROS avg vs your WR floor 5.6; trending 89668 adds"
+    "why": "6.1 ROS avg vs your WR floor 5.5; trending 54054 adds"
    },
    {
     "player_id": "12492",
     "tier": "depth",
-    "gain_vs_my_starter": 0.0,
+    "gain_vs_my_starter": 0.4,
     "bid": 2,
-    "why": "5.6 ROS avg vs your WR floor 5.6; trending 432520 adds"
+    "why": "5.9 ROS avg vs your WR floor 5.5; trending 1763608 adds"
    },
    {
-    "player_id": "12502",
+    "player_id": "12499",
     "tier": "depth",
-    "gain_vs_my_starter": -0.6,
+    "gain_vs_my_starter": 0.2,
     "bid": 2,
-    "why": "4.0 ROS avg vs your TE floor 4.6; trending 81893 adds"
+    "why": "5.7 ROS avg vs your WR floor 5.5; trending 46832 adds"
+   },
+   {
+    "player_id": "3271",
+    "tier": "depth",
+    "gain_vs_my_starter": -0.7,
+    "bid": 2,
+    "why": "3.9 ROS avg vs your TE floor 4.6; trending 44748 adds"
    },
    {
     "player_id": "8111",
     "tier": "depth",
-    "gain_vs_my_starter": -1.0,
+    "gain_vs_my_starter": -0.9,
     "bid": 2,
-    "why": "3.6 ROS avg vs your TE floor 4.6; trending 49134 adds"
+    "why": "3.7 ROS avg vs your TE floor 4.6; trending 97626 adds"
    },
    {
-    "player_id": "13322",
+    "player_id": "13421",
     "tier": "depth",
     "gain_vs_my_starter": -1.2,
     "bid": 2,
-    "why": "3.4 ROS avg vs your TE floor 4.6; trending 144977 adds"
+    "why": "3.4 ROS avg vs your TE floor 4.6; trending 196147 adds"
+   },
+   {
+    "player_id": "11579",
+    "tier": "depth",
+    "gain_vs_my_starter": -3.1,
+    "bid": 2,
+    "why": "5.6 ROS avg vs your RB floor 8.7; trending 328743 adds"
    },
    {
     "player_id": "9228",
     "tier": "depth",
-    "gain_vs_my_starter": -4.9,
+    "gain_vs_my_starter": -4.2,
     "bid": 2,
-    "why": "16.8 ROS avg vs your QB floor 21.7; trending 0 adds"
-   },
-   {
-    "player_id": "9506",
-    "tier": "depth",
-    "gain_vs_my_starter": -5.4,
-    "bid": 2,
-    "why": "5.0 ROS avg vs your RB floor 10.4; trending 250767 adds"
-   },
-   {
-    "player_id": "11563",
-    "tier": "depth",
-    "gain_vs_my_starter": -5.6,
-    "bid": 2,
-    "why": "16.1 ROS avg vs your QB floor 21.7; trending 57510 adds"
+    "why": "16.6 ROS avg vs your QB floor 20.8; trending 111772 adds"
    },
    {
     "player_id": "4663",
     "tier": "depth",
-    "gain_vs_my_starter": -5.8,
+    "gain_vs_my_starter": -4.2,
     "bid": 2,
-    "why": "4.6 ROS avg vs your RB floor 10.4; trending 78584 adds"
+    "why": "4.5 ROS avg vs your RB floor 8.7; trending 0 adds"
+   },
+   {
+    "player_id": "5995",
+    "tier": "depth",
+    "gain_vs_my_starter": -5.3,
+    "bid": 2,
+    "why": "3.4 ROS avg vs your RB floor 8.7; trending 100134 adds"
+   },
+   {
+    "player_id": "11563",
+    "tier": "depth",
+    "gain_vs_my_starter": -5.4,
+    "bid": 2,
+    "why": "15.4 ROS avg vs your QB floor 20.8; trending 68892 adds"
    },
    {
     "player_id": "4892",
     "tier": "depth",
-    "gain_vs_my_starter": -6.4,
+    "gain_vs_my_starter": -5.7,
     "bid": 2,
-    "why": "15.3 ROS avg vs your QB floor 21.7; trending 0 adds"
+    "why": "15.1 ROS avg vs your QB floor 20.8; trending 0 adds"
    },
    {
-    "player_id": "11565",
+    "player_id": "4943",
     "tier": "depth",
-    "gain_vs_my_starter": -7.9,
+    "gain_vs_my_starter": -5.8,
     "bid": 2,
-    "why": "13.8 ROS avg vs your QB floor 21.7; trending 0 adds"
+    "why": "15.0 ROS avg vs your QB floor 20.8; trending 0 adds"
    },
    {
     "player_id": "11729",
     "tier": "depth",
-    "gain_vs_my_starter": -7.9,
+    "gain_vs_my_starter": -5.9,
     "bid": 2,
-    "why": "2.5 ROS avg vs your RB floor 10.4; trending 353017 adds"
-   },
-   {
-    "player_id": "2359",
-    "tier": "depth",
-    "gain_vs_my_starter": -8.7,
-    "bid": 2,
-    "why": "1.7 ROS avg vs your RB floor 10.4; trending 126027 adds"
+    "why": "2.8 ROS avg vs your RB floor 8.7; trending 1596889 adds"
    }
   ],
   "drop_candidates": [
@@ -275,17 +275,17 @@
    },
    {
     "player_id": "5022",
-    "proj_ros": 2.8,
+    "proj_ros": 2.5,
     "keeper_value": false
    },
    {
     "player_id": "13287",
-    "proj_ros": 3.2,
+    "proj_ros": 3.7,
     "keeper_value": false
    },
    {
     "player_id": "11577",
-    "proj_ros": 3.6,
+    "proj_ros": 3.9,
     "keeper_value": false
    }
   ],
@@ -317,17 +317,17 @@
   "opponent": {
    "team": "Hasle Mules",
    "owner": "HasleMules",
-   "proj": 107.3,
-   "record": "11-1",
+   "proj": 106.8,
+   "record": "12-1",
    "roster_id": 4,
    "starters": [
-    "3294",
-    "7588",
+    "13269",
+    "7611",
     "9753",
     "7564",
     "9488",
-    "8130",
-    "7611",
+    "1466",
+    "12474",
     "13968",
     "CHI"
    ]
@@ -409,7 +409,7 @@
     "home": "SEA",
     "away": "DAL",
     "date": "2026-12-07",
-    "status": "pre_game"
+    "status": "complete"
    },
    {
     "home": "LAR",
@@ -435,98 +435,98 @@
   {
    "team": "Hasle Mules",
    "owner": "HasleMules",
-   "record": "11-1",
-   "fpts": 1335,
+   "record": "12-1",
+   "fpts": 1439,
    "me": false
   },
   {
    "team": "The Butthole Surfers",
    "owner": "Gonza1337",
-   "record": "8-4",
-   "fpts": 1284,
+   "record": "9-4",
+   "fpts": 1409,
    "me": false
   },
   {
    "team": "PAINTRAIN-TheHurtReturns",
    "owner": "doseofdosh7",
-   "record": "7-5",
-   "fpts": 1138,
+   "record": "8-5",
+   "fpts": 1213,
    "me": false
   },
   {
    "team": "Lillo Updogs",
    "owner": "KasperTveter",
-   "record": "7-5",
-   "fpts": 1125,
+   "record": "7-6",
+   "fpts": 1199,
    "me": false
   },
   {
    "team": "Wangking Hurts",
    "owner": "FantasyWang",
-   "record": "7-5",
-   "fpts": 1074,
+   "record": "7-6",
+   "fpts": 1142,
    "me": false
   },
   {
    "team": "AbusementPark",
    "owner": "AbusementPark3",
-   "record": "6-6",
-   "fpts": 1104,
+   "record": "6-7",
+   "fpts": 1194,
    "me": false
   },
   {
    "team": "Bean Whisperers",
    "owner": "BeanWhisperers",
-   "record": "6-6",
-   "fpts": 1098,
+   "record": "6-7",
+   "fpts": 1163,
    "me": false
-  },
-  {
-   "team": "thesackening",
-   "owner": "thesackening",
-   "record": "5-7",
-   "fpts": 1034,
-   "me": false
-  },
-  {
-   "team": "BosnianCougars",
-   "owner": "BosnianCougars",
-   "record": "4-8",
-   "fpts": 1108,
-   "me": true
   },
   {
    "team": "Mann\u2019s team Mann ",
    "owner": "DerekMann",
-   "record": "4-8",
-   "fpts": 1099,
+   "record": "5-8",
+   "fpts": 1191,
    "me": false
   },
   {
    "team": "TBD",
    "owner": "brorjah",
-   "record": "4-8",
-   "fpts": 1043,
+   "record": "5-8",
+   "fpts": 1141,
    "me": false
+  },
+  {
+   "team": "thesackening",
+   "owner": "thesackening",
+   "record": "5-8",
+   "fpts": 1085,
+   "me": false
+  },
+  {
+   "team": "BosnianCougars",
+   "owner": "BosnianCougars",
+   "record": "4-9",
+   "fpts": 1175,
+   "me": true
   },
   {
    "team": "Schaanning\u2019s Stallions",
    "owner": "Stallions6",
-   "record": "3-9",
-   "fpts": 1015,
+   "record": "4-9",
+   "fpts": 1118,
    "me": false
   }
  ],
  "players": {
-  "13322": {
-   "player_id": "13322",
-   "name": "Sam Roush",
-   "position": "TE",
-   "team": "CHI",
+  "12492": {
+   "player_id": "12492",
+   "name": "Pat Bryant",
+   "position": "WR",
+   "team": "DEN",
    "injury_status": "",
    "injury_note": "",
-   "proj_week": 3.9,
-   "proj_ros": 3.4,
+   "proj_week": 5.9,
+   "proj_ros": 5.9,
    "on_bye_this_week": false,
    "bye_week": 10,
    "keeper": {
@@ -534,84 +534,160 @@
     "tag_required": true,
     "note": "undrafted, tag only"
    },
-   "trending": 144977,
+   "trending": 1763608,
    "age": 23
   },
-  "11565": {
-   "player_id": "11565",
-   "name": "J.J. McCarthy",
-   "position": "QB",
-   "team": "NYG",
+  "7564": {
+   "player_id": "7564",
+   "name": "Ja'Marr Chase",
+   "position": "WR",
+   "team": "CIN",
    "injury_status": "",
    "injury_note": "",
-   "proj_week": 14.6,
-   "proj_ros": 13.8,
+   "proj_week": 12.1,
+   "proj_ros": 12.3,
    "on_bye_this_week": false,
-   "bye_week": 8,
+   "bye_week": 6,
    "keeper": {
-    "round": 15,
+    "round": 1,
     "tag_required": true,
-    "note": "undrafted, tag only"
+    "note": "Rd 1 pick, tag only"
    },
    "trending": 0,
-   "age": 23
+   "age": 26
   },
-  "5022": {
-   "player_id": "5022",
-   "name": "Dallas Goedert",
-   "position": "TE",
-   "team": "PHI",
-   "injury_status": "Out",
-   "injury_note": "Shoulder",
+  "5995": {
+   "player_id": "5995",
+   "name": "Justice Hill",
+   "position": "RB",
+   "team": "BAL",
+   "injury_status": "",
+   "injury_note": "",
    "proj_week": 0.0,
-   "proj_ros": 2.8,
+   "proj_ros": 3.4,
+   "on_bye_this_week": true,
+   "bye_week": 13,
+   "keeper": {
+    "round": 15,
+    "tag_required": true,
+    "note": "undrafted, tag only"
+   },
+   "trending": 100134,
+   "age": 29
+  },
+  "9753": {
+   "player_id": "9753",
+   "name": "Zach Charbonnet",
+   "position": "RB",
+   "team": "SEA",
+   "injury_status": "",
+   "injury_note": "",
+   "proj_week": 14.3,
+   "proj_ros": 12.2,
+   "on_bye_this_week": false,
+   "bye_week": 11,
+   "keeper": {
+    "round": 9,
+    "tag_required": false,
+    "note": "drafted Rd 11 \u2192 keep at Rd 9"
+   },
+   "trending": 0,
+   "age": 25
+  },
+  "4892": {
+   "player_id": "4892",
+   "name": "Baker Mayfield",
+   "position": "QB",
+   "team": "TB",
+   "injury_status": "",
+   "injury_note": "",
+   "proj_week": 15.1,
+   "proj_ros": 15.1,
    "on_bye_this_week": false,
    "bye_week": 10,
    "keeper": {
-    "round": 7,
-    "tag_required": false,
-    "note": "drafted Rd 9 \u2192 keep at Rd 7"
+    "round": 15,
+    "tag_required": true,
+    "note": "undrafted, tag only"
    },
    "trending": 0,
    "age": 31
   },
-  "7611": {
-   "player_id": "7611",
-   "name": "Rhamondre Stevenson",
+  "13287": {
+   "player_id": "13287",
+   "name": "Jeremiyah Love",
    "position": "RB",
-   "team": "NE",
-   "injury_status": "",
-   "injury_note": "",
-   "proj_week": 11.2,
-   "proj_ros": 11.2,
+   "team": "ARI",
+   "injury_status": "IR",
+   "injury_note": "Ankle",
+   "proj_week": 0.0,
+   "proj_ros": 3.7,
    "on_bye_this_week": false,
-   "bye_week": 11,
+   "bye_week": 14,
    "keeper": {
-    "round": 4,
+    "round": 2,
     "tag_required": true,
-    "note": "drafted Rd 4 \u2014 discounted cost would be Rd 2, so tag needed"
+    "note": "Rd 2 pick, tag only"
    },
    "trending": 0,
-   "age": 28
+   "age": 21
   },
-  "3214": {
-   "player_id": "3214",
-   "name": "Hunter Henry",
-   "position": "TE",
-   "team": "NE",
+  "13269": {
+   "player_id": "13269",
+   "name": "Fernando Mendoza",
+   "position": "QB",
+   "team": "LV",
    "injury_status": "",
    "injury_note": "",
-   "proj_week": 4.6,
-   "proj_ros": 4.6,
-   "on_bye_this_week": false,
-   "bye_week": 11,
+   "proj_week": 0.0,
+   "proj_ros": 12.4,
+   "on_bye_this_week": true,
+   "bye_week": 13,
    "keeper": {
     "round": 15,
     "tag_required": true,
     "note": "undrafted, tag only"
    },
-   "trending": 57315,
-   "age": 32
+   "trending": 292960,
+   "age": 23
+  },
+  "9228": {
+   "player_id": "9228",
+   "name": "Bryce Young",
+   "position": "QB",
+   "team": "CAR",
+   "injury_status": "",
+   "injury_note": "",
+   "proj_week": 13.6,
+   "proj_ros": 16.6,
+   "on_bye_this_week": false,
+   "bye_week": 5,
+   "keeper": {
+    "round": 15,
+    "tag_required": true,
+    "note": "undrafted, tag only"
+   },
+   "trending": 111772,
+   "age": 25
+  },
+  "12533": {
+   "player_id": "12533",
+   "name": "Jacory Croskey-Merritt",
+   "position": "RB",
+   "team": "WAS",
+   "injury_status": "",
+   "injury_note": "",
+   "proj_week": 9.7,
+   "proj_ros": 8.7,
+   "on_bye_this_week": false,
+   "bye_week": 7,
+   "keeper": {
+    "round": 4,
+    "tag_required": false,
+    "note": "drafted Rd 6 \u2192 keep at Rd 4"
+   },
+   "trending": 0,
+   "age": 25
   },
   "CHI": {
    "player_id": "CHI",
@@ -629,56 +705,75 @@
     "tag_required": true,
     "note": "undrafted, tag only"
    },
-   "trending": 0,
+   "trending": 167756,
    "age": null
   },
-  "11610": {
-   "player_id": "11610",
-   "name": "Malik Washington",
-   "position": "WR",
-   "team": "MIA",
-   "injury_status": "IR",
-   "injury_note": "Knee - ACL",
-   "proj_week": 0.0,
-   "proj_ros": 0.0,
-   "on_bye_this_week": false,
-   "bye_week": 6,
-   "keeper": {
-    "round": 13,
-    "tag_required": false,
-    "note": "drafted Rd 15 \u2192 keep at Rd 13"
-   },
-   "trending": 0,
-   "age": 25
-  },
-  "4663": {
-   "player_id": "4663",
-   "name": "Austin Ekeler",
-   "position": "RB",
-   "team": "WAS",
+  "3214": {
+   "player_id": "3214",
+   "name": "Hunter Henry",
+   "position": "TE",
+   "team": "NE",
    "injury_status": "",
    "injury_note": "",
-   "proj_week": 5.7,
+   "proj_week": 4.6,
    "proj_ros": 4.6,
    "on_bye_this_week": false,
-   "bye_week": 7,
+   "bye_week": 11,
    "keeper": {
     "round": 15,
     "tag_required": true,
     "note": "undrafted, tag only"
    },
-   "trending": 78584,
-   "age": 31
+   "trending": 0,
+   "age": 32
   },
-  "12495": {
-   "player_id": "12495",
-   "name": "Ollie Gordon II",
+  "3271": {
+   "player_id": "3271",
+   "name": "Tyler Higbee",
+   "position": "TE",
+   "team": "LAR",
+   "injury_status": "",
+   "injury_note": "",
+   "proj_week": 4.1,
+   "proj_ros": 3.9,
+   "on_bye_this_week": false,
+   "bye_week": 11,
+   "keeper": {
+    "round": 15,
+    "tag_required": true,
+    "note": "undrafted, tag only"
+   },
+   "trending": 44748,
+   "age": 33
+  },
+  "8228": {
+   "player_id": "8228",
+   "name": "Jaylen Warren",
    "position": "RB",
-   "team": "MIA",
-   "injury_status": "Questionable",
-   "injury_note": "Ankle",
-   "proj_week": 7.4,
-   "proj_ros": 10.8,
+   "team": "PIT",
+   "injury_status": "",
+   "injury_note": "",
+   "proj_week": 11.0,
+   "proj_ros": 10.5,
+   "on_bye_this_week": false,
+   "bye_week": 9,
+   "keeper": {
+    "round": 3,
+    "tag_required": false,
+    "note": "drafted Rd 5 \u2192 keep at Rd 3"
+   },
+   "trending": 0,
+   "age": 28
+  },
+  "11729": {
+   "player_id": "11729",
+   "name": "Sione Vaki",
+   "position": "RB",
+   "team": "DET",
+   "injury_status": "",
+   "injury_note": "",
+   "proj_week": 3.5,
+   "proj_ros": 2.8,
    "on_bye_this_week": false,
    "bye_week": 6,
    "keeper": {
@@ -686,18 +781,18 @@
     "tag_required": true,
     "note": "undrafted, tag only"
    },
-   "trending": 0,
-   "age": 22
+   "trending": 1596889,
+   "age": 25
   },
-  "2505": {
-   "player_id": "2505",
-   "name": "Darren Waller",
-   "position": "TE",
-   "team": "CAR",
+  "KC": {
+   "player_id": "KC",
+   "name": "KC D/ST",
+   "position": "DEF",
+   "team": "KC",
    "injury_status": "",
    "injury_note": "",
-   "proj_week": 4.8,
-   "proj_ros": 5.4,
+   "proj_week": 7.6,
+   "proj_ros": 6.5,
    "on_bye_this_week": false,
    "bye_week": 5,
    "keeper": {
@@ -705,103 +800,8 @@
     "tag_required": true,
     "note": "undrafted, tag only"
    },
-   "trending": 100494,
-   "age": 34
-  },
-  "7564": {
-   "player_id": "7564",
-   "name": "Ja'Marr Chase",
-   "position": "WR",
-   "team": "CIN",
-   "injury_status": "",
-   "injury_note": "",
-   "proj_week": 12.1,
-   "proj_ros": 12.6,
-   "on_bye_this_week": false,
-   "bye_week": 6,
-   "keeper": {
-    "round": 1,
-    "tag_required": true,
-    "note": "Rd 1 pick, tag only"
-   },
    "trending": 0,
-   "age": 26
-  },
-  "9506": {
-   "player_id": "9506",
-   "name": "Sean Tucker",
-   "position": "RB",
-   "team": "TB",
-   "injury_status": "",
-   "injury_note": "",
-   "proj_week": 5.0,
-   "proj_ros": 5.0,
-   "on_bye_this_week": false,
-   "bye_week": 10,
-   "keeper": {
-    "round": 15,
-    "tag_required": true,
-    "note": "undrafted, tag only"
-   },
-   "trending": 250767,
-   "age": 25
-  },
-  "7588": {
-   "player_id": "7588",
-   "name": "Javonte Williams",
-   "position": "RB",
-   "team": "DAL",
-   "injury_status": "",
-   "injury_note": "",
-   "proj_week": 11.8,
-   "proj_ros": 9.6,
-   "on_bye_this_week": false,
-   "bye_week": 14,
-   "keeper": {
-    "round": 4,
-    "tag_required": false,
-    "note": "drafted Rd 6 \u2192 keep at Rd 4"
-   },
-   "trending": 0,
-   "age": 26
-  },
-  "11563": {
-   "player_id": "11563",
-   "name": "Bo Nix",
-   "position": "QB",
-   "team": "DEN",
-   "injury_status": "",
-   "injury_note": "",
-   "proj_week": 16.8,
-   "proj_ros": 16.1,
-   "on_bye_this_week": false,
-   "bye_week": 10,
-   "keeper": {
-    "round": 11,
-    "tag_required": false,
-    "note": "drafted Rd 13 \u2192 keep at Rd 11"
-   },
-   "trending": 57510,
-   "age": 26
-  },
-  "9753": {
-   "player_id": "9753",
-   "name": "Zach Charbonnet",
-   "position": "RB",
-   "team": "SEA",
-   "injury_status": "",
-   "injury_note": "",
-   "proj_week": 14.4,
-   "proj_ros": 11.2,
-   "on_bye_this_week": false,
-   "bye_week": 11,
-   "keeper": {
-    "round": 9,
-    "tag_required": false,
-    "note": "drafted Rd 11 \u2192 keep at Rd 9"
-   },
-   "trending": 0,
-   "age": 25
+   "age": null
   },
   "8134": {
    "player_id": "8134",
@@ -819,46 +819,122 @@
     "tag_required": true,
     "note": "undrafted, tag only"
    },
-   "trending": 94077,
+   "trending": 54054,
    "age": 26
   },
-  "9488": {
-   "player_id": "9488",
-   "name": "Jaxon Smith-Njigba",
-   "position": "WR",
-   "team": "SEA",
+  "11579": {
+   "player_id": "11579",
+   "name": "Audric Estime",
+   "position": "RB",
+   "team": "NO",
    "injury_status": "",
    "injury_note": "",
-   "proj_week": 19.3,
-   "proj_ros": 17.5,
+   "proj_week": 3.0,
+   "proj_ros": 5.6,
    "on_bye_this_week": false,
-   "bye_week": 11,
+   "bye_week": 8,
    "keeper": {
-    "round": 2,
+    "round": 15,
     "tag_required": true,
-    "note": "Rd 2 pick, tag only"
+    "note": "undrafted, tag only"
    },
-   "trending": 0,
+   "trending": 328743,
+   "age": 23
+  },
+  "11625": {
+   "player_id": "11625",
+   "name": "Adonai Mitchell",
+   "position": "WR",
+   "team": "NYJ",
+   "injury_status": "",
+   "injury_note": "",
+   "proj_week": 0.0,
+   "proj_ros": 4.7,
+   "on_bye_this_week": true,
+   "bye_week": 13,
+   "keeper": {
+    "round": 15,
+    "tag_required": true,
+    "note": "undrafted, tag only"
+   },
+   "trending": 34392,
    "age": 24
   },
-  "8130": {
-   "player_id": "8130",
-   "name": "Trey McBride",
+  "2505": {
+   "player_id": "2505",
+   "name": "Darren Waller",
    "position": "TE",
-   "team": "ARI",
+   "team": "CAR",
    "injury_status": "",
    "injury_note": "",
-   "proj_week": 9.1,
-   "proj_ros": 7.1,
+   "proj_week": 4.8,
+   "proj_ros": 5.4,
    "on_bye_this_week": false,
-   "bye_week": 14,
+   "bye_week": 5,
    "keeper": {
-    "round": 3,
+    "round": 15,
     "tag_required": true,
-    "note": "drafted Rd 3 \u2014 discounted cost would be Rd 1, so tag needed"
+    "note": "undrafted, tag only"
+   },
+   "trending": 352314,
+   "age": 34
+  },
+  "8111": {
+   "player_id": "8111",
+   "name": "Cade Otton",
+   "position": "TE",
+   "team": "TB",
+   "injury_status": "",
+   "injury_note": "",
+   "proj_week": 3.6,
+   "proj_ros": 3.7,
+   "on_bye_this_week": false,
+   "bye_week": 10,
+   "keeper": {
+    "round": 15,
+    "tag_required": true,
+    "note": "undrafted, tag only"
+   },
+   "trending": 97626,
+   "age": 27
+  },
+  "4663": {
+   "player_id": "4663",
+   "name": "Austin Ekeler",
+   "position": "RB",
+   "team": "WAS",
+   "injury_status": "",
+   "injury_note": "",
+   "proj_week": 5.7,
+   "proj_ros": 4.5,
+   "on_bye_this_week": false,
+   "bye_week": 7,
+   "keeper": {
+    "round": 15,
+    "tag_required": true,
+    "note": "undrafted, tag only"
    },
    "trending": 0,
-   "age": 27
+   "age": 31
+  },
+  "5022": {
+   "player_id": "5022",
+   "name": "Dallas Goedert",
+   "position": "TE",
+   "team": "PHI",
+   "injury_status": "Out",
+   "injury_note": "Shoulder",
+   "proj_week": 0.0,
+   "proj_ros": 2.5,
+   "on_bye_this_week": false,
+   "bye_week": 10,
+   "keeper": {
+    "round": 7,
+    "tag_required": false,
+    "note": "drafted Rd 9 \u2192 keep at Rd 7"
+   },
+   "trending": 0,
+   "age": 31
   },
   "12499": {
    "player_id": "12499",
@@ -876,179 +952,8 @@
     "tag_required": true,
     "note": "undrafted, tag only"
    },
-   "trending": 89668,
+   "trending": 46832,
    "age": 23
-  },
-  "4892": {
-   "player_id": "4892",
-   "name": "Baker Mayfield",
-   "position": "QB",
-   "team": "TB",
-   "injury_status": "",
-   "injury_note": "",
-   "proj_week": 15.1,
-   "proj_ros": 15.3,
-   "on_bye_this_week": false,
-   "bye_week": 10,
-   "keeper": {
-    "round": 15,
-    "tag_required": true,
-    "note": "undrafted, tag only"
-   },
-   "trending": 0,
-   "age": 31
-  },
-  "9756": {
-   "player_id": "9756",
-   "name": "Jordan Addison",
-   "position": "WR",
-   "team": "MIN",
-   "injury_status": "",
-   "injury_note": "",
-   "proj_week": 5.7,
-   "proj_ros": 6.7,
-   "on_bye_this_week": false,
-   "bye_week": 6,
-   "keeper": {
-    "round": 6,
-    "tag_required": false,
-    "note": "drafted Rd 8 \u2192 keep at Rd 6"
-   },
-   "trending": 142389,
-   "age": 24
-  },
-  "11729": {
-   "player_id": "11729",
-   "name": "Sione Vaki",
-   "position": "RB",
-   "team": "DET",
-   "injury_status": "",
-   "injury_note": "",
-   "proj_week": 3.5,
-   "proj_ros": 2.5,
-   "on_bye_this_week": false,
-   "bye_week": 6,
-   "keeper": {
-    "round": 15,
-    "tag_required": true,
-    "note": "undrafted, tag only"
-   },
-   "trending": 353017,
-   "age": 25
-  },
-  "11834": {
-   "player_id": "11834",
-   "name": "Devaughn Vele",
-   "position": "WR",
-   "team": "NO",
-   "injury_status": "",
-   "injury_note": "",
-   "proj_week": 5.2,
-   "proj_ros": 5.6,
-   "on_bye_this_week": false,
-   "bye_week": 8,
-   "keeper": {
-    "round": 15,
-    "tag_required": true,
-    "note": "undrafted, tag only"
-   },
-   "trending": 187712,
-   "age": 28
-  },
-  "3294": {
-   "player_id": "3294",
-   "name": "Dak Prescott",
-   "position": "QB",
-   "team": "DAL",
-   "injury_status": "",
-   "injury_note": "",
-   "proj_week": 15.9,
-   "proj_ros": 12.5,
-   "on_bye_this_week": false,
-   "bye_week": 14,
-   "keeper": {
-    "round": 7,
-    "tag_required": false,
-    "note": "drafted Rd 9 \u2192 keep at Rd 7"
-   },
-   "trending": 0,
-   "age": 33
-  },
-  "12492": {
-   "player_id": "12492",
-   "name": "Pat Bryant",
-   "position": "WR",
-   "team": "DEN",
-   "injury_status": "",
-   "injury_note": "",
-   "proj_week": 5.9,
-   "proj_ros": 5.6,
-   "on_bye_this_week": false,
-   "bye_week": 10,
-   "keeper": {
-    "round": 15,
-    "tag_required": true,
-    "note": "undrafted, tag only"
-   },
-   "trending": 432520,
-   "age": 23
-  },
-  "12502": {
-   "player_id": "12502",
-   "name": "Gunnar Helm",
-   "position": "TE",
-   "team": "TEN",
-   "injury_status": "",
-   "injury_note": "",
-   "proj_week": 3.6,
-   "proj_ros": 4.0,
-   "on_bye_this_week": false,
-   "bye_week": 9,
-   "keeper": {
-    "round": 15,
-    "tag_required": true,
-    "note": "undrafted, tag only"
-   },
-   "trending": 81893,
-   "age": 24
-  },
-  "13287": {
-   "player_id": "13287",
-   "name": "Jeremiyah Love",
-   "position": "RB",
-   "team": "ARI",
-   "injury_status": "IR",
-   "injury_note": "Ankle",
-   "proj_week": 0.0,
-   "proj_ros": 3.2,
-   "on_bye_this_week": false,
-   "bye_week": 14,
-   "keeper": {
-    "round": 2,
-    "tag_required": true,
-    "note": "Rd 2 pick, tag only"
-   },
-   "trending": 0,
-   "age": 21
-  },
-  "12533": {
-   "player_id": "12533",
-   "name": "Jacory Croskey-Merritt",
-   "position": "RB",
-   "team": "WAS",
-   "injury_status": "",
-   "injury_note": "",
-   "proj_week": 9.7,
-   "proj_ros": 8.3,
-   "on_bye_this_week": false,
-   "bye_week": 7,
-   "keeper": {
-    "round": 4,
-    "tag_required": false,
-    "note": "drafted Rd 6 \u2192 keep at Rd 4"
-   },
-   "trending": 49824,
-   "age": 25
   },
   "7839": {
    "player_id": "7839",
@@ -1058,7 +963,7 @@
    "injury_status": "",
    "injury_note": "",
    "proj_week": 8.0,
-   "proj_ros": 8.5,
+   "proj_ros": 8.7,
    "on_bye_this_week": false,
    "bye_week": 6,
    "keeper": {
@@ -1069,116 +974,40 @@
    "trending": 0,
    "age": 27
   },
-  "9228": {
-   "player_id": "9228",
-   "name": "Bryce Young",
-   "position": "QB",
-   "team": "CAR",
+  "13421": {
+   "player_id": "13421",
+   "name": "Eli Raridon",
+   "position": "TE",
+   "team": "NE",
    "injury_status": "",
    "injury_note": "",
-   "proj_week": 13.6,
-   "proj_ros": 16.8,
+   "proj_week": 3.4,
+   "proj_ros": 3.4,
    "on_bye_this_week": false,
-   "bye_week": 5,
+   "bye_week": 11,
    "keeper": {
     "round": 15,
     "tag_required": true,
     "note": "undrafted, tag only"
    },
-   "trending": 0,
-   "age": 25
+   "trending": 196147,
+   "age": 22
   },
-  "2359": {
-   "player_id": "2359",
-   "name": "Ameer Abdullah",
-   "position": "RB",
-   "team": "JAX",
-   "injury_status": "",
-   "injury_note": "",
-   "proj_week": 4.8,
-   "proj_ros": 1.7,
-   "on_bye_this_week": false,
-   "bye_week": 7,
-   "keeper": {
-    "round": 15,
-    "tag_required": true,
-    "note": "undrafted, tag only"
-   },
-   "trending": 126027,
-   "age": 33
-  },
-  "6770": {
-   "player_id": "6770",
-   "name": "Joe Burrow",
-   "position": "QB",
-   "team": "CIN",
-   "injury_status": "",
-   "injury_note": "",
-   "proj_week": 19.0,
-   "proj_ros": 21.7,
-   "on_bye_this_week": false,
-   "bye_week": 6,
-   "keeper": {
-    "round": 3,
-    "tag_required": false,
-    "note": "drafted Rd 5 \u2192 keep at Rd 3"
-   },
-   "trending": 0,
-   "age": 29
-  },
-  "9997": {
-   "player_id": "9997",
-   "name": "Zay Flowers",
+  "9488": {
+   "player_id": "9488",
+   "name": "Jaxon Smith-Njigba",
    "position": "WR",
-   "team": "BAL",
+   "team": "SEA",
    "injury_status": "",
    "injury_note": "",
-   "proj_week": 0.0,
-   "proj_ros": 8.2,
-   "on_bye_this_week": true,
-   "bye_week": 13,
-   "keeper": {
-    "round": 3,
-    "tag_required": true,
-    "note": "drafted Rd 3 \u2014 discounted cost would be Rd 1, so tag needed"
-   },
-   "trending": 0,
-   "age": 26
-  },
-  "8228": {
-   "player_id": "8228",
-   "name": "Jaylen Warren",
-   "position": "RB",
-   "team": "PIT",
-   "injury_status": "",
-   "injury_note": "",
-   "proj_week": 11.0,
-   "proj_ros": 10.4,
+   "proj_week": 19.1,
+   "proj_ros": 17.2,
    "on_bye_this_week": false,
-   "bye_week": 9,
+   "bye_week": 11,
    "keeper": {
-    "round": 3,
-    "tag_required": false,
-    "note": "drafted Rd 5 \u2192 keep at Rd 3"
-   },
-   "trending": 0,
-   "age": 28
-  },
-  "11577": {
-   "player_id": "11577",
-   "name": "Will Shipley",
-   "position": "RB",
-   "team": "PHI",
-   "injury_status": "",
-   "injury_note": "",
-   "proj_week": 6.1,
-   "proj_ros": 3.6,
-   "on_bye_this_week": false,
-   "bye_week": 10,
-   "keeper": {
-    "round": 15,
+    "round": 2,
     "tag_required": true,
-    "note": "undrafted, tag only"
+    "note": "Rd 2 pick, tag only"
    },
    "trending": 0,
    "age": 24
@@ -1199,7 +1028,7 @@
     "tag_required": true,
     "note": "undrafted, tag only"
    },
-   "trending": 0,
+   "trending": 75258,
    "age": 24
   },
   "13968": {
@@ -1210,7 +1039,7 @@
    "injury_status": "",
    "injury_note": "",
    "proj_week": 8.2,
-   "proj_ros": 8.2,
+   "proj_ros": 8.3,
    "on_bye_this_week": false,
    "bye_week": 7,
    "keeper": {
@@ -1221,24 +1050,138 @@
    "trending": 0,
    "age": 22
   },
-  "11625": {
-   "player_id": "11625",
-   "name": "Adonai Mitchell",
+  "9756": {
+   "player_id": "9756",
+   "name": "Jordan Addison",
    "position": "WR",
-   "team": "NYJ",
+   "team": "MIN",
+   "injury_status": "Questionable",
+   "injury_note": "Thumb",
+   "proj_week": 5.7,
+   "proj_ros": 6.5,
+   "on_bye_this_week": false,
+   "bye_week": 6,
+   "keeper": {
+    "round": 6,
+    "tag_required": false,
+    "note": "drafted Rd 8 \u2192 keep at Rd 6"
+   },
+   "trending": 64827,
+   "age": 24
+  },
+  "7611": {
+   "player_id": "7611",
+   "name": "Rhamondre Stevenson",
+   "position": "RB",
+   "team": "NE",
+   "injury_status": "",
+   "injury_note": "",
+   "proj_week": 11.2,
+   "proj_ros": 11.5,
+   "on_bye_this_week": false,
+   "bye_week": 11,
+   "keeper": {
+    "round": 4,
+    "tag_required": true,
+    "note": "drafted Rd 4 \u2014 discounted cost would be Rd 2, so tag needed"
+   },
+   "trending": 0,
+   "age": 28
+  },
+  "9997": {
+   "player_id": "9997",
+   "name": "Zay Flowers",
+   "position": "WR",
+   "team": "BAL",
    "injury_status": "",
    "injury_note": "",
    "proj_week": 0.0,
-   "proj_ros": 4.5,
+   "proj_ros": 8.1,
    "on_bye_this_week": true,
    "bye_week": 13,
+   "keeper": {
+    "round": 3,
+    "tag_required": true,
+    "note": "drafted Rd 3 \u2014 discounted cost would be Rd 1, so tag needed"
+   },
+   "trending": 0,
+   "age": 26
+  },
+  "12495": {
+   "player_id": "12495",
+   "name": "Ollie Gordon II",
+   "position": "RB",
+   "team": "MIA",
+   "injury_status": "Questionable",
+   "injury_note": "Ankle",
+   "proj_week": 7.4,
+   "proj_ros": 8.3,
+   "on_bye_this_week": false,
+   "bye_week": 6,
    "keeper": {
     "round": 15,
     "tag_required": true,
     "note": "undrafted, tag only"
    },
    "trending": 0,
-   "age": 24
+   "age": 22
+  },
+  "11610": {
+   "player_id": "11610",
+   "name": "Malik Washington",
+   "position": "WR",
+   "team": "MIA",
+   "injury_status": "IR",
+   "injury_note": "Knee - ACL",
+   "proj_week": 0.0,
+   "proj_ros": 0.0,
+   "on_bye_this_week": false,
+   "bye_week": 6,
+   "keeper": {
+    "round": 13,
+    "tag_required": false,
+    "note": "drafted Rd 15 \u2192 keep at Rd 13"
+   },
+   "trending": 0,
+   "age": 25
+  },
+  "6770": {
+   "player_id": "6770",
+   "name": "Joe Burrow",
+   "position": "QB",
+   "team": "CIN",
+   "injury_status": "",
+   "injury_note": "",
+   "proj_week": 19.0,
+   "proj_ros": 20.8,
+   "on_bye_this_week": false,
+   "bye_week": 6,
+   "keeper": {
+    "round": 3,
+    "tag_required": false,
+    "note": "drafted Rd 5 \u2192 keep at Rd 3"
+   },
+   "trending": 0,
+   "age": 29
+  },
+  "12474": {
+   "player_id": "12474",
+   "name": "Woody Marks",
+   "position": "RB",
+   "team": "HOU",
+   "injury_status": "",
+   "injury_note": "",
+   "proj_week": 5.5,
+   "proj_ros": 6.1,
+   "on_bye_this_week": false,
+   "bye_week": 8,
+   "keeper": {
+    "round": 8,
+    "tag_required": false,
+    "note": "drafted Rd 10 \u2192 keep at Rd 8"
+   },
+   "trending": 0,
+   "age": 25
   },
   "9493": {
    "player_id": "9493",
@@ -1259,34 +1202,53 @@
    "trending": 0,
    "age": 25
   },
-  "KC": {
-   "player_id": "KC",
-   "name": "KC D/ST",
-   "position": "DEF",
+  "1466": {
+   "player_id": "1466",
+   "name": "Travis Kelce",
+   "position": "TE",
    "team": "KC",
    "injury_status": "",
    "injury_note": "",
-   "proj_week": 7.6,
-   "proj_ros": 5.2,
+   "proj_week": 7.5,
+   "proj_ros": 7.9,
    "on_bye_this_week": false,
    "bye_week": 5,
+   "keeper": {
+    "round": 10,
+    "tag_required": false,
+    "note": "drafted Rd 12 \u2192 keep at Rd 10"
+   },
+   "trending": 0,
+   "age": 37
+  },
+  "11834": {
+   "player_id": "11834",
+   "name": "Devaughn Vele",
+   "position": "WR",
+   "team": "NO",
+   "injury_status": "",
+   "injury_note": "",
+   "proj_week": 5.2,
+   "proj_ros": 5.5,
+   "on_bye_this_week": false,
+   "bye_week": 8,
    "keeper": {
     "round": 15,
     "tag_required": true,
     "note": "undrafted, tag only"
    },
-   "trending": 0,
-   "age": null
+   "trending": 150493,
+   "age": 28
   },
-  "8111": {
-   "player_id": "8111",
-   "name": "Cade Otton",
-   "position": "TE",
-   "team": "TB",
+  "11577": {
+   "player_id": "11577",
+   "name": "Will Shipley",
+   "position": "RB",
+   "team": "PHI",
    "injury_status": "",
    "injury_note": "",
-   "proj_week": 3.6,
-   "proj_ros": 3.6,
+   "proj_week": 6.1,
+   "proj_ros": 3.9,
    "on_bye_this_week": false,
    "bye_week": 10,
    "keeper": {
@@ -1294,17 +1256,49 @@
     "tag_required": true,
     "note": "undrafted, tag only"
    },
-   "trending": 49134,
-   "age": 27
+   "trending": 0,
+   "age": 24
+  },
+  "11563": {
+   "player_id": "11563",
+   "name": "Bo Nix",
+   "position": "QB",
+   "team": "DEN",
+   "injury_status": "",
+   "injury_note": "",
+   "proj_week": 16.8,
+   "proj_ros": 15.4,
+   "on_bye_this_week": false,
+   "bye_week": 10,
+   "keeper": {
+    "round": 11,
+    "tag_required": false,
+    "note": "drafted Rd 13 \u2192 keep at Rd 11"
+   },
+   "trending": 68892,
+   "age": 26
+  },
+  "4943": {
+   "player_id": "4943",
+   "name": "Sam Darnold",
+   "position": "QB",
+   "team": "SEA",
+   "injury_status": "",
+   "injury_note": "",
+   "proj_week": 17.9,
+   "proj_ros": 15.0,
+   "on_bye_this_week": false,
+   "bye_week": 11,
+   "keeper": {
+    "round": 15,
+    "tag_required": true,
+    "note": "undrafted, tag only"
+   },
+   "trending": 0,
+   "age": 29
   }
  },
- "alerts": [
-  {
-   "type": "waiver",
-   "title": "Waivers run tomorrow",
-   "body": "Top target: Jordan Addison \u2014 bid 2 FAAB"
-  }
- ],
+ "alerts": [],
  "summary": {},
  "vapid_public_key": "",
  "links": {
